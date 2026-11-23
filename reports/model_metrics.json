@@ -1,0 +1,22 @@
+{
+  "train_orders": 76659,
+  "test_orders": 19165,
+  "test_bad_review_rate": 0.0967,
+  "roc_auc": 0.653,
+  "average_precision": 0.267,
+  "orders_flagged": 657,
+  "baseline_precision": 0.469,
+  "baseline_recall": 0.166,
+  "model_precision": 0.495,
+  "model_recall": 0.175,
+  "top_features": {
+    "days_late": 0.049,
+    "n_items": 0.0488,
+    "delivery_days": 0.0071,
+    "n_sellers": 0.0061,
+    "promised_days": 0.003,
+    "seller_state": 0.0018,
+    "items_value": 0.0016,
+    "customer_state": 0.001
+  }
+}
