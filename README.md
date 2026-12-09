@@ -56,4 +56,4 @@ Python · SQL (DuckDB) · pandas · scikit-learn · matplotlib · Streamlit
 
 ## Data
 
-[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licensed CC BY-NC-SA 4.0. The raw data is not included in this repository.
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) .
